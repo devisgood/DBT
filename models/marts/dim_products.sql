@@ -1,0 +1,10 @@
+SELECT
+    PRODUCT_ID,
+    PRODUCT_NAME,
+    MANUFACTURER,
+    BRAND,
+    PRODUCT_TYPE,
+    PRODUCT_SIZE,
+    CONTAINER,
+    RETAIL_PRICE
+FROM {{ ref('stg_products') }}

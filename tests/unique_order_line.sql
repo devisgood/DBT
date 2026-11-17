@@ -1,0 +1,9 @@
+SELECT
+    ORDER_ID,
+    LINE_NUMBER,
+    COUNT(*) AS DUPLICATE_COUNT
+FROM {{ ref('fct_sales') }}
+GROUP BY
+    ORDER_ID,
+    LINE_NUMBER
+HAVING COUNT(*) > 1
